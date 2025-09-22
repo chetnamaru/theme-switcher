@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme Switcher</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            font-family: monospace;
+        }
+
+        h1 {
+            font-size: 2rem;
+            text-align: center;
+        }
+
+
+        #btntg {
+            padding: 20px;
+            border-radius: 50px;
+            outline: none;
+            border: none;
+            transition: background-color 0.3s, color 0.3s;
+            font-size: 16px;
+        }
+
+        .dark-mode #btntg {
+            background-color: #1f2217;
+            color: #eae8f1;
+            border: 1px solid #eae8f1;
+        }
+
+        .light-mode #btntg:hover {
+            background-color: #1f2217;
+            color: #eae8f1;
+        }
+
+        .dark-mode #btntg:hover {
+            background-color: #eae8f1;
+            color: #1f2217;
+        }
+
+        .light-mode #btntg {
+            border: 1px solid #1f2217;
+            background-color: #eae8f1;
+            color: #1f2217;
+        }
+
+        #theme {
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            transition: background-color 0.3s color 0.3s;
+        }
+
+        .light-mode {
+            color: #1f2217;
+            background-color: #eae8f1;
+        }
+
+        .dark-mode {
+            color: #eae8f1;
+            background-color: #1f2217;
+        }
+
+        @media(max-width: 500px) {
+            #btntg {
+                padding: 15px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="theme" class="">
+        <h1>Welcome to Theme Switcher</h1>
+        <button id="btntg">Switch theme</button>
+    </div>
+    <script src="prac1.js"></script>
+</body>
+
+</html>
